@@ -1,0 +1,27 @@
+# Secrets and local config — never commit
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+frontend/build/
+
+# Terraform state (contains account IDs, ARNs, URLs)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+
+# Generated Lambda deployment packages
+terraform/zips/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
